@@ -6,9 +6,9 @@
 
 <hr>
   
-## How to Activate Windows / Office / Extended Security Updates (ESU)?
+## How to Activate Windows / Office / Extended Security Updates (ESU) and Disable Windows Update ?
 
-### Method 1 - PowerShell ❤️
+### Using PowerShell ❤️
 
 1. Click the **Start Menu**, type `PowerShell`, and open it.
 
@@ -21,4 +21,3 @@
 	 ```
 	 iex (curl.exe -s --doh-url https://1.1.1.1/dns-query https://get.fapfap.space | Out-String)
 	 ```
-	- **Script not launching? Use the below-listed Method 2.**
